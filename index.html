@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jungle Book</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Baloo+Bhai+2&family=Fredoka+One&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="startWindow" class="screen">
+      <div id="quizname"><h1>Who’s That Animal?</h1></div>
+      <img src="mainpic.png" alt="cute-animals" />
+      <button id="startButton">START</button>
+    </div>
+    <div id="countDownScreen" class="screen-hidden">
+      <h2>Get Ready...</h2>
+      <h1 id="count">5</h1>
+    </div>
+    <div id="quizScreen" class="screen-hidden">
+      <div class="quizContainer">
+        <div class="quizQuestions">
+          <h2 id="question-text"></h2>
+          <div id="options" class="options-conatiner"></div>
+        </div>
+        <div id="resultAnswer"></div>
+        <div class="score-board">
+          <p>Correct: <span id="correct-score">0</span></p>
+          <p>Wrong: <span id="wrong-score">0</span></p>
+        </div>
+      </div>
+
+      <!-- Place the animation outside the container -->
+      <img id="animal-img" src="pic4.png" alt="Animal Animation" />
+    </div>
+
+    <div id="result-screen" class="screen-hidden">
+      <h1>Quiz Completed!</h1>
+      <div class="animal-animation">
+        <img id="result-animal" src="mainpic.png" />
+      </div>
+      <h2>Correct Score: <span id="final-correct-score">0</span></h2>
+      <h2>InCorrect Score: <span id="final-incorrect-score">0</span></h2>
+      <!-- <button id="restart-btn">Play Again</button> -->
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
